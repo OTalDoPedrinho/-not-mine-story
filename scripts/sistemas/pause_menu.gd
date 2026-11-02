@@ -25,11 +25,11 @@ func _on_button_pressed() -> void:
 func _on_button_2_pressed() -> void:
 	# Voltar ao Main Menu
 	fechar_pause()
-	queue_free()
-	
 	# Aguarda um frame para garantir que foi removido
-	await get_tree().process_frame
+	#await get_tree().process_frame
 	get_tree().change_scene_to_file("res://cenas/sistemas/main_menu.tscn")
+	
+	queue_free()
 
 func _on_button_3_pressed() -> void:
 	# Abrir Opções

@@ -13,7 +13,7 @@ var was_on_floor: bool = false
 #endregion
 
 #region @
-@export var j_force = 250
+@export var j_force = 300
 @export var j_force_min = 100
 @export var dash_spd = 300
 @export var dash_dur = .1

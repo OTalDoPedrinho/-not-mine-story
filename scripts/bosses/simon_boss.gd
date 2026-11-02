@@ -125,7 +125,8 @@ func _atk2():
 	var quiques = 3
 	while quiques > 0:
 		velocity.x = follow_dir * speed * 1.75  # Velocidade aumentada
-		await get_tree().physics_frame
+		if get_tree().physics_frame:
+			await get_tree().physics_frame
 		
 		if is_on_wall():
 			quiques -= 1
