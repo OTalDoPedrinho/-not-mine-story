@@ -95,7 +95,7 @@ func _physics_process(delta: float) -> void:
 		state.shoot:
 			_shoot(delta)
 		state.take_dmg:
-			_take_dmg(move_x, delta)
+			_take_dmg(delta)
 		state.die:
 			_die()
 		state.talk:
@@ -215,7 +215,7 @@ func _atk(delta: float) -> void:
 		$AtkHitbox.monitoring = false
 		cur_state = state.idle
 
-func _take_dmg(move_x: int, delta: float) -> void:
+func _take_dmg(delta: float) -> void:
 	velocity.x = knockback_dir * knockback_force
 	iframes_timer += delta
 	
